@@ -1,0 +1,38 @@
+title: "0x54AD"
+tagline: cybersecurity & reverse engineering
+email: you@example.com
+description: >-
+  Notes on cybersecurity, reverse engineering and low-level.
+baseurl: "" # for project pages (0x54AD.github.io/<repo>), use "/<repo>"
+url: "https://0x54AD.github.io"
+github_username: "0x54AD"
+
+lang: en
+timezone: America/Sao_Paulo
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  hard_wrap: false
+
+permalink: /:year/:month/:day/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: post
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - .gitignore
+  - README.md

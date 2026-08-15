@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+  {% include head.html %}
+  <body>
+    <div class="wrap">
+      {% include header.html %}
+      <main class="page-content">
+        {{ content }}
+      </main>
+      <footer class="site-footer">
+        <span>&copy; {{ site.time | date: '%Y' }} {{ site.title }}</span><span class="cursor">▊</span>
+      </footer>
+    </div>
+  </body>
+</html>
